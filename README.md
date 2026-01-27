@@ -25,8 +25,5 @@ After installation, Python provides tools such as the Python Interpreter and IDL
 
 ## 🧪 Verification of Installation
 - Open Command Prompt or Terminal  
-- Type:
-  ```bash
-  python --version
 ## ✅ Conclusion
 Python was successfully installed on the system and its installation was verified using the command prompt/terminal. The correct setup of Python ensures smooth execution of programs without errors. Understanding the installation and verification process helps in avoiding common configuration issues and provides a strong foundation for learning Python programming. Since Python is widely used in various fields such as web development, data science, artificial intelligence, and automation, proper installation is an essential first step for effective programming.
